@@ -1,0 +1,15 @@
+{
+    "name": "shophub-ecommerce-capstone",
+    "version": "1.0.0",
+    "description": "Production-ready e-commerce product catalog capstone project",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+    "dependencies": {
+        "vite": "^7.1.3"
+    },
+    "devDependencies": {}
+}
